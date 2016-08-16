@@ -10,7 +10,7 @@ $buttons[] = [
     'title' => 'No',
     'url' => BotRouter::generatePostBack('order', 'decline',  ['orderId' => 11]),
 ];
-$this->botBridge->sendButtons(self::$user->getSourceId(), [
+$this->botBridge->sendButtons($recipientId, [
     'caption' => 'Confirm order?',
     'buttons' => $buttons,
 ]);
