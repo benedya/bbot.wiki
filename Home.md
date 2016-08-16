@@ -4,4 +4,4 @@
 
 | Feature                   | Telegram        | Messenger     | Example       |
 | -------------             | -------------   |:-------------:|:-------------:|
-| Sending text message      | Supports        | Supports      |`$botBridge->sendText('Hello');` |
+| Send text message         | Supports        | Supports      |`$botBridge->sendText('Hello');` |
