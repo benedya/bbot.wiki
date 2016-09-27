@@ -1,15 +1,15 @@
 
 
-### List of supported features
-## Send text message 
+## Examples of supported features
+### Send text message 
 ```php
 $botBridge->sendText('Hello');
 ```
-## Send image
+### Send image
 ```php
 $botBridge->sendImg('http://site.com/img.jpg');
 ```
-## Send buttons
+### Send buttons
 ```php
 $botBridge->->sendButtons($userId, [
                 'caption' => 'Do you want get this order?',
