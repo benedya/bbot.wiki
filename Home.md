@@ -1,11 +1,36 @@
 
 
 ### List of supported features
-
-| Feature                   | Telegram        | Messenger     | Example       |
-| -------------             | -------------   |:-------------:|:-------------:|
-| Send text message         | Yes             | Yes      |`$botBridge->sendText('Hello');` |
-| Send an image             | Yes             | Yes      |`$botBridge->sendImg('http://site.com/img.jpg');` |
+## Send text message 
+```php
+$botBridge->sendText('Hello');
+```
+## Send image
+```php
+$botBridge->sendImg('http://site.com/img.jpg');
+```
+## Send buttons
+```php
+$botBridge->->sendButtons($userId, [
+                'caption' => 'Do you want get this order?',
+                'buttons' => [
+                   [
+                         'type' => 'postback',
+                         'title' => 'Yes',
+                         'url' => BotRouter::generatePostBack('order', 'getOrder', [
+                              'action' => 'confirm'
+                         ]),
+                   ],
+                    [
+                         'type' => 'postback',
+                         'title' => 'No',
+                         'url' => BotRouter::generatePostBack('order', 'getOrder', [
+                              'action' => 'decline'
+                         ]),
+                   ]
+                ],
+            ]);
+```
 
 
 to be continued...
