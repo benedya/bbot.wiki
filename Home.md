@@ -11,7 +11,7 @@ $botBridge->sendImg('http://site.com/img.jpg');
 ```
 ### Send buttons
 ```php
-$botBridge->->sendButtons($userId, [
+$botBridge->sendButtons($userId, [
                 'caption' => 'Do you want get this order?',
                 'buttons' => [
                    [
